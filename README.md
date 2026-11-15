@@ -25,10 +25,10 @@
 | Debian  | kubeop/debian:13            | hkccr.ccs.tencentyun.com/kubeop/debian:13                    |
 | Ubuntu  | kubeop/ubuntu:24.04         | hkccr.ccs.tencentyun.com/kubeop/ubuntu:24.04                 |
 | Ubuntu  | kubeop/ubuntu:26.04         | hkccr.ccs.tencentyun.com/kubeop/ubuntu:26.04                 |
-| Golang  | kubeop/golang:1.26.10       | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.10               |
-| Golang  | kubeop/golang:1.26.10-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.10-alpine        |
-| Golang  | kubeop/golang:1.27.3        | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.3                |
-| Golang  | kubeop/golang:1.27.3-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.3-alpine         |
+| Golang  | kubeop/golang:1.26.11       | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.11               |
+| Golang  | kubeop/golang:1.26.11-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.11-alpine        |
+| Golang  | kubeop/golang:1.27.4        | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.4                |
+| Golang  | kubeop/golang:1.27.4-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.4-alpine         |
 | OpenJDK | kubeop/openjdk:8-jdk        | hkccr.ccs.tencentyun.com/kubeop/openjdk:8-jdk                |
 | OpenJDK | kubeop/openjdk:8-jre        | hkccr.ccs.tencentyun.com/kubeop/openjdk:8-jre                |
 | OpenJDK | kubeop/openjdk:11-jdk       | hkccr.ccs.tencentyun.com/kubeop/openjdk:11-jdk               |
@@ -61,9 +61,9 @@
 | Kubedog | kubeop/kubedog:0.13.0       | hkccr.ccs.tencentyun.com/kubeop/kubedog:0.13.0               |
 | Nginx   | kubeop/nginx:1.30.6         | hkccr.ccs.tencentyun.com/kubeop/nginx:1.30.6                 |
 | Nginx   | kubeop/nginx:1.31.8         | hkccr.ccs.tencentyun.com/kubeop/nginx:1.31.8                 |
-| NodeJs  | kubeop/nodejs:22.23.4       | hkccr.ccs.tencentyun.com/kubeop/nodejs:22.23.4               |
-| NodeJs  | kubeop/nodejs:24.22.2       | hkccr.ccs.tencentyun.com/kubeop/nodejs:24.22.2               |
-| NodeJs  | kubeop/nodejs:26.13.0       | hkccr.ccs.tencentyun.com/kubeop/nodejs:26.13.0               |
+| NodeJs  | kubeop/nodejs:22.23.5       | hkccr.ccs.tencentyun.com/kubeop/nodejs:22.23.5               |
+| NodeJs  | kubeop/nodejs:24.22.3       | hkccr.ccs.tencentyun.com/kubeop/nodejs:24.22.3               |
+| NodeJs  | kubeop/nodejs:26.13.1       | hkccr.ccs.tencentyun.com/kubeop/nodejs:26.13.1               |
 | Python  | kubeop/python:3.11.18       | hkccr.ccs.tencentyun.com/kubeop/python:3.11.18               |
 | Python  | kubeop/python:3.12.16       | hkccr.ccs.tencentyun.com/kubeop/python:3.12.16               |
 | Python  | kubeop/python:3.13.18       | hkccr.ccs.tencentyun.com/kubeop/python:3.13.18               |
