@@ -39,9 +39,9 @@
 | OpenJDK | kubeop/openjdk:21-jre       | hkccr.ccs.tencentyun.com/kubeop/openjdk:21-jre               |
 | OpenJDK | kubeop/openjdk:25-jdk       | hkccr.ccs.tencentyun.com/kubeop/openjdk:25-jdk               |
 | OpenJDK | kubeop/openjdk:25-jre       | hkccr.ccs.tencentyun.com/kubeop/openjdk:25-jre               |
-| Jenkins | kubeop/jenkins:2.580.2      | hkccr.ccs.tencentyun.com/kubeop/jenkins:2.580.2              |
-| Docker  | kubeop/docker:29.10.0       | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.0               |
-| Docker  | kubeop/docker:29.10.0-alpine | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.0-alpine        |
+| Jenkins | kubeop/jenkins:2.580.3      | hkccr.ccs.tencentyun.com/kubeop/jenkins:2.580.3              |
+| Docker  | kubeop/docker:29.10.1       | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.1               |
+| Docker  | kubeop/docker:29.10.1-alpine | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.1-alpine        |
 | Buildkit | kubeop/buildkit:v0.34.2-cli | hkccr.ccs.tencentyun.com/kubeop/buildkit:v0.34.2-cli         |
 | Maven   | kubeop/maven:3.9.16-java8   | hkccr.ccs.tencentyun.com/kubeop/maven:3.9.16-java8           |
 | Maven   | kubeop/maven:3.9.16-java11  | hkccr.ccs.tencentyun.com/kubeop/maven:3.9.16-java11          |
@@ -59,8 +59,8 @@
 | Kubectl | kubeop/kubectl:v1.36.6      | hkccr.ccs.tencentyun.com/kubeop/kubectl:v1.36.6              |
 | Kubectl | kubeop/kubectl:v1.37.2      | hkccr.ccs.tencentyun.com/kubeop/kubectl:v1.37.2              |
 | Kubedog | kubeop/kubedog:0.13.0       | hkccr.ccs.tencentyun.com/kubeop/kubedog:0.13.0               |
-| Nginx   | kubeop/nginx:1.30.7         | hkccr.ccs.tencentyun.com/kubeop/nginx:1.30.7                 |
-| Nginx   | kubeop/nginx:1.31.9         | hkccr.ccs.tencentyun.com/kubeop/nginx:1.31.9                 |
+| Nginx   | kubeop/nginx:1.30.8         | hkccr.ccs.tencentyun.com/kubeop/nginx:1.30.8                 |
+| Nginx   | kubeop/nginx:1.31.10        | hkccr.ccs.tencentyun.com/kubeop/nginx:1.31.10                |
 | NodeJs  | kubeop/nodejs:22.23.5       | hkccr.ccs.tencentyun.com/kubeop/nodejs:22.23.5               |
 | NodeJs  | kubeop/nodejs:24.22.3       | hkccr.ccs.tencentyun.com/kubeop/nodejs:24.22.3               |
 | NodeJs  | kubeop/nodejs:26.13.1       | hkccr.ccs.tencentyun.com/kubeop/nodejs:26.13.1               |

@@ -1,9 +1,9 @@
 FROM kubeop/openjdk:21-jdk
 LABEL maintainer="Sonic Ma <sonic.ma@outlook.com>"
 
-ARG JENKINS_VERSION=2.580.2
-ARG PLUGIN_CLI_VERSION=2.15.0
-ARG GIT_LFS_VERSION=3.8.0
+ARG JENKINS_VERSION=2.580.3
+ARG PLUGIN_CLI_VERSION=2.16.0
+ARG GIT_LFS_VERSION=3.8.1
 ARG user=jenkins
 ARG group=jenkins
 ARG uid=1000
