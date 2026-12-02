@@ -63,6 +63,7 @@ RUN set -eux; \
       curl -L -s -o git-lfs.tgz "https://github.com/git-lfs/git-lfs/releases/download/v${GIT_LFS_VERSION}/git-lfs-linux-${arch}-v${GIT_LFS_VERSION}.tar.gz"; \
       tar xzf git-lfs.tgz; \
       bash git-lfs-*/install.sh; \
+      git lfs install --skip-repo --system; \
       rm -rf git-lfs*
 
 EXPOSE ${http_port}
