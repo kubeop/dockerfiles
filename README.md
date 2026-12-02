@@ -26,9 +26,7 @@
 | Ubuntu  | kubeop/ubuntu:24.04         | hkccr.ccs.tencentyun.com/kubeop/ubuntu:24.04                 |
 | Ubuntu  | kubeop/ubuntu:26.04         | hkccr.ccs.tencentyun.com/kubeop/ubuntu:26.04                 |
 | Golang  | kubeop/golang:1.26.11       | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.11               |
-| Golang  | kubeop/golang:1.26.11-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.26.11-alpine        |
 | Golang  | kubeop/golang:1.27.4        | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.4                |
-| Golang  | kubeop/golang:1.27.4-alpine | hkccr.ccs.tencentyun.com/kubeop/golang:1.27.4-alpine         |
 | OpenJDK | kubeop/openjdk:8-jdk        | hkccr.ccs.tencentyun.com/kubeop/openjdk:8-jdk                |
 | OpenJDK | kubeop/openjdk:8-jre        | hkccr.ccs.tencentyun.com/kubeop/openjdk:8-jre                |
 | OpenJDK | kubeop/openjdk:11-jdk       | hkccr.ccs.tencentyun.com/kubeop/openjdk:11-jdk               |
@@ -41,7 +39,6 @@
 | OpenJDK | kubeop/openjdk:25-jre       | hkccr.ccs.tencentyun.com/kubeop/openjdk:25-jre               |
 | Jenkins | kubeop/jenkins:2.580.3      | hkccr.ccs.tencentyun.com/kubeop/jenkins:2.580.3              |
 | Docker  | kubeop/docker:29.10.1       | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.1               |
-| Docker  | kubeop/docker:29.10.1-alpine | hkccr.ccs.tencentyun.com/kubeop/docker:29.10.1-alpine        |
 | Buildkit | kubeop/buildkit:v0.34.2-cli | hkccr.ccs.tencentyun.com/kubeop/buildkit:v0.34.2-cli         |
 | Maven   | kubeop/maven:3.9.16-java8   | hkccr.ccs.tencentyun.com/kubeop/maven:3.9.16-java8           |
 | Maven   | kubeop/maven:3.9.16-java11  | hkccr.ccs.tencentyun.com/kubeop/maven:3.9.16-java11          |

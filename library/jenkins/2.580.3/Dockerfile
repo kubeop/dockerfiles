@@ -28,7 +28,7 @@ ENV JENKINS_UC="https://updates.jenkins.io"
 ENV JENKINS_UC_EXPERIMENTAL="https://updates.jenkins.io/experimental"
 ENV JENKINS_INCREMENTALS_REPO_MIRROR="https://repo.jenkins-ci.org/incrementals"
 ENV JENKINS_PLUGIN_INFO="https://updates.jenkins.io/plugin-versions.json"
-ENV JENKINS_UC_DOWNLOAD_URL="https://mirrors.ustc.edu.cn/jenkins/plugins/"
+ENV JENKINS_UC_DOWNLOAD_URL="https://mirrors.tuna.tsinghua.edu.cn/jenkins/plugins/"
 
 RUN set -eux; \
       apt-get update; \
